@@ -1,0 +1,6 @@
+add_library(mythos_engine STATIC src/window.cpp)
+add_library(mythos::engine ALIAS mythos_engine)
+target_include_directories(mythos_engine PUBLIC include)
+target_compile_features(mythos_engine PUBLIC cxx_std_20)
+target_link_libraries(mythos_engine PUBLIC SDL3::SDL3)
+mythos_set_warnings(mythos_engine)

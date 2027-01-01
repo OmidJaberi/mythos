@@ -1,0 +1,1 @@
+mythos_add_executable(mythos_example_clear_color main.cpp)

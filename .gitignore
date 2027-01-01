@@ -1,0 +1,7 @@
+build/
+.deps/
+CMakeUserPresets.json
+.vs/
+.vscode/
+.idea/
+.DS_Store
